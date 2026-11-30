@@ -1,6 +1,6 @@
 <HTML>
     <head>
-        <title>My Website</title>
+        <title><?php echo $config['site_name']; ?></title>
     </head>
 
     <body>

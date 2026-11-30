@@ -1,5 +1,5 @@
 <footer>
-    <p>&copy; <?php echo date('Y'); ?></p>
+    <p>&copy; <?php echo $config['year']; ?></p>
 </footer>
 </body>
 </html>
