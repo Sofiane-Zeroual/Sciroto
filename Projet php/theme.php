@@ -1,5 +1,5 @@
 <?php
-$choix = $_GET['choix'] ?? clair; 
+$choix = $_GET['choix'] ?? 'clair'; 
 if ($choix !== 'clair' && $choix !== 'sombre') {
     $choix = 'clair';
 }
@@ -7,9 +7,10 @@ if ($choix !== 'clair' && $choix !== 'sombre') {
 setcookie("theme", $choix, [
 "expires" => time() + 3600 * 24 * 30, // 30 jours
 "path" => "/",
-"secure" => true, // uniquement en HTTPS
+"secure" => false, // uniquement en HTTPS
 "httponly" => true, // inaccessible en JavaScript
 "samesite" => "Lax"
 ]);
 header('Location: index.php');
+exit;
 ?>
