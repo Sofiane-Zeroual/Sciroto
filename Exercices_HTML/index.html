@@ -2,42 +2,64 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Campus Café</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus Café - Accueil</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <header>
         <h1>Mon club de lecture</h1>
+        <p>Bienvenue !</p>
         <nav>
             <ul>
                 <li><a href="index.html">Accueil</a></li>
-                <li><a href="https://www.google.com">Site externe</a></li>
-                <li><a href="partenaires.html">Partenaires</a></li>
+                <li><a href="partenaires.html">Nos partenaires</a></li>
+                <li><a href="https://www.isep.fr" target="_blank">Isep</a></li>
             </ul>
         </nav>
-    </header><main>
-        <!-- Première section : liste des livres -->
+    </header>
+
+    <main>
         <section>
-            <h2>Prochains livres à lire</h2>
-            <p>Voici notre sélection pour les mois à venir :</p>
+            <h2>Présentation</h2>
+            <p>Chaque mois, nous lisons un livre et nous en discutons ensemble.</p>
+            <div class="conteneur-image">
+                <img src="livre.jpeg" alt="Espace du club de lecture" width="400">
+                <span class="badge-nouveau">Nouveau</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>À lire prochainement</h2>
             <ol>
-                <li>1984 - George Orwell</li>
-                <li>L'Étranger - Albert Camus</li>
-                <li>Le Petit Prince - Antoine de Saint-Exupéry</li>
+                <li>Dune</li>
+                <li>Emma</li>
+                <li>Le Petit Prince</li>
             </ol>
         </section>
 
-        <!-- Seconde section : l'image -->
         <section>
-            <h2>Notre espace lecture</h2>
-            <p>Un coin agréable pour lire et échanger.</p>
-            <img src="livre.jpeg" alt="Espace du club de lecture" width="400">
+            <h2>Livres</h2>
+            <div class="liste-livres">
+                <article class="livre">
+                    <h3>Dune</h3>
+                    <p>Un classique de la science-fiction.</p>
+                </article>
+                <article class="livre">
+                    <h3>Emma</h3>
+                    <p>Une comédie de mœurs de Jane Austen.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <p>Écris-nous à <a href="mailto:club@example.org">club@example.org</a>.</p>
         </section>
     </main>
-    <footer>
-    <p>© 2026 Campus Café - Tous droits réservés.</p>
-</footer>
 
+    <footer>
+        <p>© 2026 Campus Café - Tous droits réservés.</p>
+    </footer>
 </body>
 </html>

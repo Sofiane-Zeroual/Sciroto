@@ -3,76 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Nos partenaires - Campus Café</title>
+    <title>Campus Café - Nos partenaires</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <p>Mon club de lecture</p>
+        <h1>Mon club de lecture</h1>
+        <p>Nos partenaires</p>
         <nav>
             <ul>
                 <li><a href="index.html">Accueil</a></li>
-                <li><a href="https://www.google.com">Site externe</a></li>
-                <li><a href="partenaires.html">Partenaires</a></li>
+                <li><a href="partenaires.html">Nos partenaires</a></li>
+                <li><a href="https://www.isep.fr" target="_blank">Isep</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <h1>Voici nos partenaires</h1>
+        <h2>Voici nos partenaires</h2>
 
-        <section>
-            <h2>Liste de nos partenaires</h2>
+        <div class="conteneur-partenaires">
             <table>
-                <caption>Nos partenaires</caption>
+                <caption>Liste des partenaires</caption>
                 <tr>
                     <th>Partenaire</th>
                     <th>Adresse</th>
                 </tr>
                 <tr>
-                    <td>Librairie du Quartier</td>
-                    <td>14 rue des Écoles, 75005 Paris</td>
+                    <td>Bibliothèque municipale de Vanves</td>
+                    <td>Vanves</td>
                 </tr>
                 <tr>
-                    <td>Café Littéraire</td>
-                    <td>28 boulevard Saint-Michel, 75006 Paris</td>
+                    <td>Bibliothèque municipale d'Issy-les-Moulineaux</td>
+                    <td>Issy-les-Moulineaux</td>
                 </tr>
                 <tr>
-                    <td>Éditions de l'Aube</td>
-                    <td>5 rue de la Gare, 69002 Lyon</td>
+                    <td>Bibliothèque municipale de Malakoff</td>
+                    <td>Malakoff</td>
                 </tr>
             </table>
-        </section>
 
-        <section>
-            <h2>Devenez partenaire du club de lecture</h2>
             <form action="#" method="post">
-                <p>
-                    <label for="nom">Nom :</label>
-                    <input type="text" id="nom" name="nom" required>
-                </p>
+                <h3>Devenez partenaire du club de lecture !</h3>
 
-                <p>
-                    <label for="email">Email :</label>
-                    <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
-                </p>
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required>
 
-                <p>
-                    <label for="mdp">Mot de passe :</label>
-                    <input type="password" id="mdp" name="mdp">
-                </p>
+                <label for="email">Adresse e-mail :</label>
+                <input type="email" id="email" name="email" placeholder="Votre e-mail ici" required>
 
-                <p>
-                    <label for="date_debut">Date de début de partenariat :</label>
-                    <input type="date" id="date_debut" name="date_debut">
-                </p>
+                <label for="mdp">Mot de passe :</label>
+                <input type="password" id="mdp" name="mdp" required>
 
-                <p>
-                    <label for="nb_livres">Nombre de livres mis à disposition par semaine :</label>
-                    <input type="number" id="nb_livres" name="nb_livres">
-                </p>
+                <label for="date_collab">Date de début de collaboration :</label>
+                <input type="date" id="date_collab" name="date_collab">
+
+                <label for="nb_livres">Nombre de livres mis à disposition par semaine :</label>
+                <input type="number" id="nb_livres" name="nb_livres" min="1">
 
                 <fieldset>
-                    <legend>Avez-vous déjà été partenaire par le passé ?</legend>
+                    <legend>Avez-vous déjà été partenaire du Club de lecture ?</legend>
                     <input type="radio" id="partenaire_oui" name="deja_partenaire" value="oui">
                     <label for="partenaire_oui">Oui</label>
 
@@ -80,32 +70,30 @@
                     <label for="partenaire_non">Non</label>
                 </fieldset>
 
-                <p>Catégories de livres mis à disposition :</p>
-                <p>
-                    <input type="checkbox" id="cat_roman" name="categories" value="roman">
-                    <label for="cat_roman">Roman</label><br>
+                <fieldset>
+                    <legend>Quelles catégories de livres mettez-vous à disposition ?</legend>
+                    <input type="checkbox" id="cat_roman" name="categories[]" value="roman">
+                    <label for="cat_roman">Roman</label>
 
-                    <input type="checkbox" id="cat_sf" name="categories" value="sf">
-                    <label for="cat_sf">Science-fiction</label><br>
+                    <input type="checkbox" id="cat_sf" name="categories[]" value="sf">
+                    <label for="cat_sf">Science-Fiction</label>
 
-                    <input type="checkbox" id="cat_policier" name="categories" value="policier">
-                    <label for="cat_policier">Policier</label><br>
+                    <input type="checkbox" id="cat_policier" name="categories[]" value="policier">
+                    <label for="cat_policier">Policier</label>
 
-                    <input type="checkbox" id="cat_enfance" name="categories" value="enfance">
-                    <label for="cat_enfance">Petite enfance</label><br>
+                    <input type="checkbox" id="cat_enfance" name="categories[]" value="enfance">
+                    <label for="cat_enfance">Petite enfance</label>
 
-                    <input type="checkbox" id="cat_autres" name="categories" value="autres">
+                    <input type="checkbox" id="cat_autres" name="categories[]" value="autres">
                     <label for="cat_autres">Autres</label>
-                </p>
+                </fieldset>
 
-                <p>
-                    <label for="infos">Autres informations :</label><br>
-                    <textarea id="infos" name="infos" rows="5" cols="40"></textarea>
-                </p>
+                <label for="infos">Autres informations :</label>
+                <textarea id="infos" name="infos" rows="5" cols="40"></textarea>
 
                 <button type="submit">S'inscrire</button>
             </form>
-        </section>
+        </div>
     </main>
 
     <footer>
