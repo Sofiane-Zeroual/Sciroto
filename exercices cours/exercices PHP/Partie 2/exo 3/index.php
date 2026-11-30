@@ -1,13 +1,13 @@
 <?php
 try
 {
-    $pdo = new PDO('mysql:host=localhost;dbname=atelier_php', 'root', '');
+    $pdo = new PDO('mysql:host=localhost;dbname=test', 'root', '');
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 }
 catch (PDOException $e)
 {
     echo "Error: " . $e->getMessage();
-    exit();
+    exit;
 }
 ?>
 
@@ -19,7 +19,7 @@ catch (PDOException $e)
     <h1>PDO Example</h1>
 
     <?php
-    $stmt = $pdo->prepare("SELECT id, nom, tel FROM user");
+    $stmt = $pdo->prepare("SELECT id, nom, email FROM users");
     $stmt->execute();
     $tous = $stmt->fetchAll();
     ?>
@@ -28,8 +28,8 @@ catch (PDOException $e)
 
     <?php
     foreach ($tous as $user) {
-        echo "ID: " . $user['id'] . " - Nom: " . $user['nom'] . " - Tel: " . $user['tel'] . "<br>";
-}
+        echo "ID: " . $user['id'] . " - Nom: " . htmlspecialchars($user['nom']) . " - Email: " . htmlspecialchars($user['email']) . "<br>";
+    }
     ?>
 
 </body>
