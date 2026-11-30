@@ -26,7 +26,7 @@ $texte = ($theme === 'sombre') ? '#fff' : '#000';
     <h1>Session</h1>
 
     <p>Nombre de visites : <?php echo $_SESSION['visites']; ?></p>
-    <p><a href="index.php">Recharger la page</a></p>
+    <p><a href="index 1.php">Recharger la page</a></p>
     <p><a href="logout.php">Se déconnecter</a></p>
 
 </body>
