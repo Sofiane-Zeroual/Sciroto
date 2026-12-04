@@ -22,7 +22,7 @@ if(isset($_GET["action"]) && $_GET["action"]=="save") {
 		$reponse = insertUser($db, $_GET["nom"], $_GET["prenom"]);
 		
 	}
-
+}
 
 
 if(isset($_GET["action"]) && ($_GET["action"]=="ajouter" || $_GET["action"]=="modifier")) {
@@ -37,7 +37,7 @@ if(isset($_GET["action"]) && ($_GET["action"]=="ajouter" || $_GET["action"]=="mo
 		$prenom = $user["prenom"];
 		$id = $user["id"];
 	}
-}
+
 	
 	?>	
 	
