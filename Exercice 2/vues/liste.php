@@ -14,7 +14,7 @@
     </thead>
 
     <tbody>
-        <?php foreach ($users as $user) { ?>
+        <?php foreach ($utilisateurs as $user) { ?>
             <tr>
                 <td><?= htmlspecialchars($user["nom"]) ?></td>
                 <td><?= htmlspecialchars($user["prenom"]) ?></td>

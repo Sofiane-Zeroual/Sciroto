@@ -1,13 +1,13 @@
 <?php
 declare(strict_types=1);
 
-require_once __DIR__ . "/../modeles/users.php";
+require_once __DIR__ . "/../modeles/usersutilisateurs.php";
 
 $fonction = $_GET["fonction"] ?? "liste";
 
 switch ($fonction) {
     case "liste":
-        $users = listeUsers();
+        $utilisateurs = listeUsers();
         $titre = "Liste des utilisateurs";
         require __DIR__ . "/../vues/liste.php";
         break;
