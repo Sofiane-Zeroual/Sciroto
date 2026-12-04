@@ -9,7 +9,7 @@ switch ($fonction) {
     case "liste":
         $users = listeUsers();
         $titre = "Liste des utilisateurs";
-        require __DIR__ . "/../vues/users_liste.php";
+        require __DIR__ . "/../vues/liste.php";
         break;
 
     case "detail":
@@ -25,7 +25,7 @@ switch ($fonction) {
         }
 
         $titre = $user["nom"];
-        require __DIR__ . "/../vues/users_detail.php";
+        require __DIR__ . "/../vues/details.php";
         break;
 
     default:
