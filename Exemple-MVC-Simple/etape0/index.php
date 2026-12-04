@@ -10,17 +10,16 @@
 
 
 <?php
-$db = new PDO("mysql:host=localhost;dbname=mvc_exemple", "root", "");
+require_once("model/connexion.php");
+require_once("model/fonction.php");
 
 
 if(isset($_GET["action"]) && $_GET["action"]=="save") {
 	if(isset($_GET["id"]) &&  $_GET["id"]!=null) {
-		$reponse = $db->prepare("update users set nom = ?, prenom = ? where id = ?");
-		$reponse->execute(array($_GET["nom"],$_GET["prenom"], $_GET["id"] ));
+		$reponse = updateUser($db, $_GET["nom"], $_GET["prenom"], $_GET["id"]);
 		
 	} else {
-		$reponse = $db->prepare("insert into users (nom,prenom) values (?,?)");
-		$reponse->execute(array($_GET["nom"], $_GET["prenom"]));
+		$reponse = insertUser($db, $_GET["nom"], $_GET["prenom"]);
 		
 	}
 }
@@ -32,12 +31,10 @@ if(isset($_GET["action"]) && ($_GET["action"]=="ajouter" || $_GET["action"]=="mo
 	$id = "";
 	
 	if($_GET["action"]=="modifier") {
-		$reponse = $db->prepare("select * from users where id=?");
-		$reponse->execute(array($_GET["id"]));
-
-    while($user = $reponse->fetch()){
-		$nom = $user["nom"];		
-		$prenom = $user["prenom"];		
+		$reponse = selectUser($db, $_GET["id"]);
+		$user = $reponse->fetch();
+		$nom = $user["nom"];
+		$prenom = $user["prenom"];
 		$id = $user["id"];
 	}
 }
@@ -54,8 +51,8 @@ if(isset($_GET["action"]) && ($_GET["action"]=="ajouter" || $_GET["action"]=="mo
 
 <?php	
 } else { 
-	$reponse = $db->prepare("select * from users ");
-		$reponse->execute();
+	$reponse = selectAllUsers($db);
+
 
 
 ?>
