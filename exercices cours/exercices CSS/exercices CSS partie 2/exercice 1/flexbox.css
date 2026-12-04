@@ -1,0 +1,42 @@
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2B3A67;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    margin-left: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    width: 80px;
+    height: auto;
+}
+
+/* Exercice 3 - Responsive Flexbox */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+    }
+}
