@@ -11,7 +11,7 @@
 
 <?php
 require_once("model/connexion.php");
-require_once("model/fonction.php");
+require_once("model/functions.php");
 
 
 if(isset($_GET["action"]) && $_GET["action"]=="save") {
@@ -22,7 +22,7 @@ if(isset($_GET["action"]) && $_GET["action"]=="save") {
 		$reponse = insertUser($db, $_GET["nom"], $_GET["prenom"]);
 		
 	}
-}
+
 
 
 if(isset($_GET["action"]) && ($_GET["action"]=="ajouter" || $_GET["action"]=="modifier")) {
@@ -41,44 +41,20 @@ if(isset($_GET["action"]) && ($_GET["action"]=="ajouter" || $_GET["action"]=="mo
 	
 	?>	
 	
-	<form action="index.php" method="get">
-		Nom : <input type="text" name="nom" value="<?php echo $nom; ?>"/>
-		Prenom : <input type="text" name="prenom" value="<?php echo $prenom; ?>"/>
-		<input type="hidden" name="id" value="<?php echo $id; ?>"/>
-		<input type="hidden" name="action" value="save"/>
-		<input type="submit"/>
-	</form>
+	<?php require_once("vues/edit.php"); ?>
 
 <?php	
+}
 else { 
 	$reponse = selectAllUsers($db);
-
+}
 
 
 ?>
 
-<table border=1px>
-	<?php
-	while($user = $reponse->fetch()) {
-	?>				
-	<tr>
-		<td>
-			<?php echo $user["nom"]; ?>
-		</td>
-		<td>
-			<?php echo $user["prenom"]; ?>
-		</td>
-		<td>
-			<?php echo '<a href="index.php?action=modifier&id='.$user["id"].'">modifier</a>' ?>
-		</td>
-	</tr>
-	<?php } ?>	
-	
-</table>
+<?php require_once("vues/liste.php"); ?>
 
-<a href="index.php?action=ajouter">ajouter</a>
-
-<?php } ?>	
+<?php  ?>	
 	</body>
 </html>
 
