@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-require_once __DIR__ . "/../modeles/usersutilisateurs.php";
+require_once __DIR__ . "/../modeles/utilisateurs.php";
 
 $fonction = $_GET["fonction"] ?? "liste";
 
