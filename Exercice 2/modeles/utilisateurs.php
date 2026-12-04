@@ -14,3 +14,17 @@ function userParId(int $id): array|false
     $stmt->execute(["id" => $id]);
     return $stmt->fetch();
 }
+
+function ajouterUtilisateur(string $nom, string $prenom, string $email): void
+{
+    $stmt = connexion()->prepare(
+        "INSERT INTO users (nom, prenom, email, role)
+        VALUES (:nom, :prenom, :email, 'user')"
+    );
+
+    $stmt->execute([
+        "nom" => $nom,
+        "prenom" => $prenom,
+        "email" => $email
+    ]);
+}

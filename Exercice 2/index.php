@@ -11,7 +11,7 @@ declare(strict_types=1);
 $cible = $_GET["cible"] ?? "accueil";
 
 // Liste blanche : jamais de require direct d'un paramètre non vérifié
-$autorises = ["accueil", "capteurs", "utilisateurs"];
+$autorises = ["accueil", "capteurs", "utilisateurs", "inscription"];
 $fichier = __DIR__ . "/controleurs/" . $cible . ".php";
 
 if (!in_array($cible, $autorises, true) || !file_exists($fichier)) {
