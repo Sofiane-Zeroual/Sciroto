@@ -10,7 +10,7 @@
 
 
 <?php
-$db = new PDO("mysql:host=localhost;dbname=mvc_exemple", "root", "");
+$db = new PDO("mysql:host=localhost;dbname=MVC_Exemple", "root", "");
 
 
 if(isset($_GET["action"]) && $_GET["action"]=="save") {
