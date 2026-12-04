@@ -11,6 +11,7 @@
     <nav>
       <a href="index.php">Accueil</a>
       <a href="index.php?cible=capteurs&amp;fonction=liste">Capteurs</a>
+      <a href="index.php?cible=utilisateurs">Utilisateurs</a>
     </nav>
   </header>
   <main>
