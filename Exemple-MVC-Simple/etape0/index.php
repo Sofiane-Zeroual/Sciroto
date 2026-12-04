@@ -47,14 +47,14 @@ if(isset($_GET["action"]) && ($_GET["action"]=="ajouter" || $_GET["action"]=="mo
 }
 else { 
 	$reponse = selectAllUsers($db);
-}
+
 
 
 ?>
 
 <?php require_once("vues/liste.php"); ?>
 
-<?php  ?>	
+<?php } ?>	
 	</body>
 </html>
 

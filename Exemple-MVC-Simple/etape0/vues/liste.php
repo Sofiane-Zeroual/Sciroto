@@ -1,4 +1,3 @@
-<?php
 <table border=1px>
 	<?php
 	while($user = $reponse->fetch()) {
@@ -19,4 +18,3 @@
 </table>
 
 <a href="index.php?action=ajouter">ajouter</a>
-?>
