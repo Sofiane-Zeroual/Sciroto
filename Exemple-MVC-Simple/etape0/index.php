@@ -50,7 +50,7 @@ if(isset($_GET["action"]) && ($_GET["action"]=="ajouter" || $_GET["action"]=="mo
 	</form>
 
 <?php	
-} else { 
+else { 
 	$reponse = selectAllUsers($db);
 
 
