@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Nos partenaires</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mon club de lecture</h1>
+        <p>Nos partenaires</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="partenaires.html">Nos partenaires</a></li>
+                <li><a href="https://www.isep.fr">Isep</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Voici nos partenaires</h2>
+
+        <section>
+            <h2>Liste des partenaires</h2>
+
+            <table>
+                <tr>
+                    <th>Partenaire</th>
+                    <th>Adresse</th>
+                </tr>
+                <tr>
+                    <td>Bibliothèque municipale de Vanves</td>
+                    <td>Vanves</td>
+                </tr>
+                <tr>
+                    <td>Bibliothèque municipale d'Issy-les-Moulineaux</td>
+                    <td>Issy-les-Moulineaux</td>
+                </tr>
+                <tr>
+                    <td>Bibliothèque municipale de Malakoff</td>
+                    <td>Malakoff</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Devenez partenaire du club de lecture !</h2>
+
+            <form>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" name="email" placeholder="Votre e-mail ici" required>
+
+                <label for="mdp">Mot de passe</label>
+                <input type="password" id="mdp" name="mdp" required>
+
+                <label for="date">Date de début de collaboration</label>
+                <input type="date" id="date" name="date">
+
+                <label for="nombre">Nombre de livres mis à disposition par semaine</label>
+                <input type="number" id="nombre" name="nombre" min="0">
+
+                <p>Avez-vous déjà été partenaire du Club de lecture ?</p>
+
+                <label>
+                    <input type="radio" name="partenaire" value="oui"> Oui
+                </label>
+
+                <label>
+                    <input type="radio" name="partenaire" value="non"> Non
+                </label>
+
+                <p>Quelles catégories de livres mettez-vous à disposition ?</p>
+
+                <label>
+                    <input type="checkbox" name="categorie[]" value="roman"> Roman
+                </label>
+
+                <label>
+                    <input type="checkbox" name="categorie[]" value="science-fiction"> Science-Fiction
+                </label>
+
+                <label>
+                    <input type="checkbox" name="categorie[]" value="policier"> Policier
+                </label>
+
+                <label>
+                    <input type="checkbox" name="categorie[]" value="enfance"> Petite enfance
+                </label>
+
+                <label>
+                    <input type="checkbox" name="categorie[]" value="autres"> Autres
+                </label>
+
+                <label for="infos">Autres informations :</label>
+                <textarea id="infos" name="infos" rows="6"></textarea>
+
+                <button type="submit">S'inscrire</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Mon club de lecture - 2026</p>
+    </footer>
+
+</body>
+</html>

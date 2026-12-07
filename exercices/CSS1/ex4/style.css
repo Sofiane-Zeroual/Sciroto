@@ -1,0 +1,226 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --bleu: #2B3A67;
+    --vert: #4ade80;
+    --fond: #f8fafc;
+    --texte: #1e293b;
+}
+
+/* EXERCICE 1 */
+
+body {
+    font-family: system-ui, sans-serif;
+    color: var(--texte);
+    margin: 0;
+    padding: 0 10px;
+    background-color: var(--fond);
+}
+
+header, footer {
+    background-color: var(--bleu);
+    color: white;
+    padding: 1rem 1.5rem;
+}
+
+h1 {
+    font-size: 32px;
+    color: white;
+}
+
+h2 {
+    color: var(--bleu);
+    font-size: 24px;
+}
+
+h3 {
+    color: #475569;
+    font-size: 18px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+.livre {
+    background-color: white;
+    border: 1px solid #dddddd;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+}
+
+/* EXERCICE 2 */
+
+main {
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2rem;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 1rem;
+    text-align: left;
+}
+
+th {
+    background-color: var(--bleu);
+    color: white;
+}
+
+td {
+    background-color: white;
+}
+
+form {
+    background-color: white;
+    padding: 1.5rem;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+button {
+    background-color: var(--bleu);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+/* EXERCICE 3 */
+
+nav ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.livres {
+    display: flex;
+    gap: 1rem;
+}
+
+.livre {
+    flex: 1;
+}
+
+.partenaires {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.liste-partenaires {
+    width: 40%;
+}
+
+.inscription {
+    width: 50%;
+}
+
+/* EXERCICE 4 */
+
+/* Badge Nouveau */
+
+.image-conteneur {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+}
+
+.image-conteneur img {
+    display: block;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: var(--vert);
+    color: #05150b;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Survol des liens */
+
+nav a:hover,
+nav a:focus {
+    color: var(--vert);
+    border-bottom: 2px solid var(--vert);
+    padding-bottom: 4px;
+}
+
+/* Sélection des champs */
+
+input:focus,
+textarea:focus {
+    border-color: var(--vert);
+    outline: 1px solid var(--vert);
+}
+
+/* Survol du bouton */
+
+button:hover {
+    background-color: var(--vert);
+    color: #05150b;
+}
+
+/* Barre décorative des titres */
+
+h2 {
+    position: relative;
+    padding-left: 15px;
+}
+
+h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10%;
+    width: 5px;
+    height: 80%;
+    background-color: var(--vert);
+    border-radius: 5px;
+}
